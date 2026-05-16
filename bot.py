@@ -3,7 +3,7 @@ from telegram.ext import ApplicationBuilder, MessageHandler, filters, ContextTyp
 from openai import OpenAI
 import os
 # 🔑 TU TOKEN DE TELEGRAM
-TELEGRAM_TOKEN = "8598728203:AAHd1uHh18eb21OFvzcrjXF73Q4hP6kCo9s"
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
 
 # 🔑 TU API KEY
 client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
